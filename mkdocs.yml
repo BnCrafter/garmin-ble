@@ -1,0 +1,12 @@
+site_name: garmin-ble
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Quick Start: quickstart.md
+  - Protocols:
+    - BLE: protocol/BLE/index.md
+    - Garmin: protocol/Garmin/index.md
+theme: readthedocs
+plugins:
+    - search
+    - mermaid2
